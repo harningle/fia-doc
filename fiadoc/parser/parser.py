@@ -4022,7 +4022,8 @@ class StartingGridParser(BaseParser):
                         session=self.session,
                         car_number=x.car_no
                     ),
-                    objects=[SessionEntryObject(grid=x.starting_grid)]
+                    objects=[SessionEntryObject(grid=x.starting_grid,
+                                                is_pit_lane_start=x.pit_lane)]
                 ).model_dump(exclude_none=True, exclude_unset=True),
                 axis=1
             ).tolist()

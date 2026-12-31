@@ -9,7 +9,8 @@
         },
         "objects": [
             {
-                "grid": 1
+                "grid": 1,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -23,7 +24,8 @@
         },
         "objects": [
             {
-                "grid": 2
+                "grid": 2,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -37,7 +39,8 @@
         },
         "objects": [
             {
-                "grid": 3
+                "grid": 3,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -51,7 +54,8 @@
         },
         "objects": [
             {
-                "grid": 4
+                "grid": 4,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -65,7 +69,8 @@
         },
         "objects": [
             {
-                "grid": 5
+                "grid": 5,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -79,7 +84,8 @@
         },
         "objects": [
             {
-                "grid": 6
+                "grid": 6,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -93,7 +99,8 @@
         },
         "objects": [
             {
-                "grid": 7
+                "grid": 7,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -107,7 +114,8 @@
         },
         "objects": [
             {
-                "grid": 8
+                "grid": 8,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -121,7 +129,8 @@
         },
         "objects": [
             {
-                "grid": 9
+                "grid": 9,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -135,7 +144,8 @@
         },
         "objects": [
             {
-                "grid": 10
+                "grid": 10,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -149,7 +159,8 @@
         },
         "objects": [
             {
-                "grid": 11
+                "grid": 11,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -163,7 +174,8 @@
         },
         "objects": [
             {
-                "grid": 12
+                "grid": 12,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -177,7 +189,8 @@
         },
         "objects": [
             {
-                "grid": 13
+                "grid": 13,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -191,7 +204,8 @@
         },
         "objects": [
             {
-                "grid": 14
+                "grid": 14,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -205,7 +219,8 @@
         },
         "objects": [
             {
-                "grid": 15
+                "grid": 15,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -219,7 +234,8 @@
         },
         "objects": [
             {
-                "grid": 16
+                "grid": 16,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -233,7 +249,8 @@
         },
         "objects": [
             {
-                "grid": 17
+                "grid": 17,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -247,7 +264,8 @@
         },
         "objects": [
             {
-                "grid": 18
+                "grid": 18,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -261,7 +279,8 @@
         },
         "objects": [
             {
-                "grid": 19
+                "grid": 19,
+                "is_pit_lane_start": false
             }
         ]
     },
@@ -275,7 +294,8 @@
         },
         "objects": [
             {
-                "grid": 20
+                "grid": 20,
+                "is_pit_lane_start": true
             }
         ]
     },
@@ -289,7 +309,8 @@
         },
         "objects": [
             {
-                "grid": 21
+                "grid": 21,
+                "is_pit_lane_start": true
             }
         ]
     },
@@ -303,7 +324,8 @@
         },
         "objects": [
             {
-                "grid": 22
+                "grid": 22,
+                "is_pit_lane_start": true
             }
         ]
     }

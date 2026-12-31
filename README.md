@@ -12,7 +12,7 @@ PDF parsers to extract structured data from FIA F1 documents. The output is read
 | `QualifyingParser` | `'quali'`, `'sprint_quali'` | Qualifying Session Classification, Qualifying Session Sector Analysis | `SessionEntry`, `Lap` (for Q1/Q2/Q3 or SQ1/SQ2/SQ3) |
 | `RaceParser` | `'race'`, `'sprint'` | Race Classification, Race Lap Analysis, Race History Chart, Race Lap Chart, Race Sector Analysis | `SessionEntry`, `Lap` |
 | `PitStopParser` | `'race'`, `'sprint'` | Race Pit Stop Summary | `PitStop` |
-| `StartingGridParser` | `'race'`, `'sprint'` | Starting Grid | `SessionEntry` (grid position only) |
+| `StartingGridParser` | `'race'`, `'sprint'` | Starting Grid | `SessionEntry` (grid position and pit lane start only) |
 
 The PDFs can be found on at FIA website, e.g. [Event&Timing Information](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/miami-grand-prix/eventtiming-information) or [Decision documents](https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Miami%20Grand%20Prix). The parsers are tested against documents from year 2025 onwards, and *may* also work for earlier years (though not very well tested).
 
